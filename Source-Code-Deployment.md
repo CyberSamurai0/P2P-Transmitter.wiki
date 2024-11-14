@@ -11,7 +11,7 @@ git clone https://github.com/CyberSamurai0/P2P-Transmitter
 ```
 
 ## Building
-The easiest approach to compilation is using the [Official Pi Pico VS Code Extension](https://marketplace.visualstudio.com/items?itemName=raspberry-pi.raspberry-pi-pico).
+The easiest approach to compilation is using the [Official Pi Pico VS Code Extension](https://marketplace.visualstudio.com/items?itemName=raspberry-pi.raspberry-pi-pico). Make sure you select `Pico` as the Kit.
 
 Once the project is initialized, build the project using CMake.
 
