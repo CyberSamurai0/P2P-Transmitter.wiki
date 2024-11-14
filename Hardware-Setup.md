@@ -1,4 +1,3 @@
-# Hardware Setup
 Due to the nature of this project, the provided source code will not operate as expected without a Raspberry Pi Pico microcontroller and the necessary peripherals. This guide details the components and configuration needed to implement the project yourself.
 
 ## Required Materials
